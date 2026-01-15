@@ -1,0 +1,25 @@
+[dotenv@17.2.3] injecting env (2) from .env -- tip: audit secrets and track compliance: https://dotenvx.com/ops
+Connected to MongoDB
+Created: Demo Book
+Get by ISBN: Demo Book
+Updated rating: 4.6
+Deleted: 978-DEMO-0001
+Rowling: 1
+Sci-Fi: 19
+1990-2000: 9
+Top10: [
+  'Deep Space Drift #49',
+  'Magic Academy #48',
+  'Harry Potter and Sample Stone',
+  'Courtroom Logic #47',
+  'Deep Space Drift #46',
+  'Magic Academy #45',
+  'Courtroom Logic #44',
+  'Deep Space Drift #43',
+  'Magic Academy #42',
+  'Courtroom Logic #41'
+]
+Magic in title: 18
+Avg Fantasy pageCount: 381
+Top author: { _id: 'Ava Orion', bookCount: 19 }
+Avg rating after 2010: 2.408333333333333
